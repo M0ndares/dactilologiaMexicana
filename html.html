@@ -3,7 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <link rel="icon" type="image/jpg" href="fotos/header_dactiMex.png">
+    <link rel="icon" type="image/png" href="fotos/header_dactiMex.png">
     <meta name="theme-color" content="#ff00b8">
     <title>dactimex</title>
     <link rel="stylesheet" href="style.css">
@@ -11,25 +11,35 @@
 <body>
     <div id="anuncio">
         <h1>¡Bienvenid@ a dactimex!</h1>
-        <img id="gestos" src="fotos/gestos.png"> 
-        <p>Dactimex es capaz de clasificar los 29 gestos mostrados en la imagen superior haciendo uso de 
-            tu webcam. Asegúrate de mostrar claramente tu mano. -Osval Valladares
-        </p>
-        <button id="continuar" class="buttons">CONTINUAR</button>
+        <div class="manta">
+            <img id="gestos" src="fotos/gestos.png" width="1243" height="540"
+                 alt="Las señas de las letras A a la Z de la Lengua de Señas Mexicana, más una para borrar y otra para pausar o continuar">
+            <p>Dactimex es capaz de clasificar los 29 gestos mostrados en la imagen superior haciendo uso de
+                tu webcam. Asegúrate de mostrar claramente tu mano. <span class="firma">-Osval Valladares</span>
+            </p>
+            <button id="continuar" class="buttons">CONTINUAR</button>
+            <div class="bordado"></div>
+        </div>
     </div>
     <div id="daWholeThing">
-        <h3 id="timer"></h3>
-        <img src="fotos/frame.png"; class="frame">
-        <div id="camera-container">
-            <video id="video" autoplay playsinline></video>
-            <canvas id="canvas"></canvas>
+        <div class="escena">
+            <img src="fotos/frame.png" class="frame" alt="">
+            <div class="manta">
+                <h3 id="timer"></h3>
+                <div id="camera-container">
+                    <video id="video" autoplay playsinline muted></video>
+                    <canvas id="canvas"></canvas>
+                </div>
+                <div id="result-box" aria-live="polite">Esperando cámara...</div>
+                <div id="confidence-box"></div>
+                <div class="controles">
+                    <button id="pause-button" onclick="clicked(true)" class="buttons" aria-label="Pausar o continuar">⏸️</button>
+                    <button id="reset-button" onclick="clicked(false)" class="buttons" aria-label="Borrar el texto">🔄</button>
+                </div>
+                <div class="bordado"></div>
+            </div>
+            <img src="fotos/frame.png" class="frame" alt="">
         </div>
-        <img src="fotos/frame.png"; class="frame">
-        <div id="result-box">Esperando cámara...</div>
-        <div id="confidence-box"></div>
-        <br>
-        <button id="pause-button" onclick="clicked(true)" class="buttons">⏸️</button>
-        <button id="reset-button" onclick="clicked(false)" class="buttons"">🔄</button>
     </div>
     <script src="script.js"></script>
 </body>
