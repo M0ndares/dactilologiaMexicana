@@ -36,7 +36,7 @@ This project implements an optimized Full-Stack pipeline:
 ### Architecture
 - **Frontend:** HTML5, CSS3, JavaScript
 - **Backend API:** Python 3.11.9, Flask
-- **AI/ML Engine:** TensorFlow Lite, MediaPipe, EfficientNet2
+- **AI/ML Engine:** TensorFlow Lite, MediaPipe, EfficientNetB2
 - **Image Processing:** OpenCV, NumPy
 
 ---
